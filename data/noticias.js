@@ -24,6 +24,10 @@
 var SC = window.SC = window.SC || {};
 
 SC.noticias = [
+  { fecha: '2026-11-28', tipo: 'video', clave: 'video:DjIur3re1Ak',
+    titulo: 'Nuevo video: «Six Circle - New Horizon»',
+    texto: 'Ya está en el canal de YouTube de Six Circle.',
+    imagen: 'assets/img/videos/DjIur3re1Ak.webp', enlace: 'https://www.youtube.com/watch?v=DjIur3re1Ak', enlaceTexto: 'Ver en YouTube' },
   { fecha: '2026-11-26', tipo: 'video', clave: 'video:N-UJxQ_vu6A',
     titulo: 'Nuevo video: «Six Circle - Gravity»',
     texto: 'Ya está en el canal de YouTube de Six Circle.',

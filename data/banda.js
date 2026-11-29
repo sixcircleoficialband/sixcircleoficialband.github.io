@@ -148,6 +148,7 @@ SC.lanzamientos = [
    destacado: true -> aparece en la página de Inicio.
    --------------------------------------------------------------------- */
 SC.videos = [
+  { id: 'DjIur3re1Ak', destacado: true, titulo: 'Six Circle - New Horizon', fecha: '2026-11-28' },
   { id: 'N-UJxQ_vu6A', destacado: true, titulo: 'Six Circle - Gravity', fecha: '2026-11-26' },
   { id: 'tHHVorFs5Jo', destacado: true, titulo: 'Six Circle - Concrete Resonance  (Sub)', fecha: '2026-11-26' },
   { id: 'ZoM25X4KyQQ', destacado: true, titulo: 'Six Circle - Cure My Tragedy (sub español/ingles)', fecha: '2026-10-29' },
