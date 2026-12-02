@@ -24,6 +24,10 @@
 var SC = window.SC = window.SC || {};
 
 SC.noticias = [
+  { fecha: '2026-12-01', tipo: 'lanzamiento', clave: 'lanzamiento:new-horizon',
+    titulo: 'Nuevo sencillo: «New Horizon»',
+    texto: '«New Horizon» ya está en plataformas digitales (sencillo · metal). Disponible en Apple Music y Deezer.',
+    imagen: 'assets/img/portadas/new-horizon.webp', enlace: 'https://music.apple.com/us/album/new-horizon-single/6840093515', enlaceTexto: 'Escuchar en Apple Music' },
   { fecha: '2026-11-28', tipo: 'video', clave: 'video:DjIur3re1Ak',
     titulo: 'Nuevo video: «Six Circle - New Horizon»',
     texto: 'Ya está en el canal de YouTube de Six Circle.',
