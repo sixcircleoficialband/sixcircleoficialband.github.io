@@ -63,7 +63,7 @@ SC.spotifyArtista = '23iBH7nrnQqxBkPd5LfuVx';
 SC.lanzamientos = [
   { titulo: 'New Horizon', tipo: 'Sencillo', fecha: '2026-12-01', genero: 'Metal',
     portada: 'assets/img/portadas/new-horizon.webp',
-    enlaces: { apple: 'https://music.apple.com/us/album/new-horizon-single/6840093515', deezer: 'https://www.deezer.com/album/1157229161' } },
+    enlaces: { spotify: 'https://open.spotify.com/album/4DXRhhJ6KKg1UnML9FdW7e', apple: 'https://music.apple.com/us/album/new-horizon-single/6840093515', deezer: 'https://www.deezer.com/album/1157229161' } },
   { titulo: 'Chains of Echoes', tipo: 'Sencillo', fecha: '2026-11-13', otrasFechas: ['2026-09-10'], genero: 'Metal',
     portada: 'assets/img/portadas/chains-of-echoes.webp',
     enlaces: { apple: 'https://music.apple.com/us/album/chains-of-echoes-single/6832672687', deezer: 'https://www.deezer.com/album/1142586301' } },
