@@ -129,7 +129,7 @@ SC.lanzamientos = [
     enlaces: { apple: 'https://music.apple.com/us/album/paper-airplane-map-single/6805504559', deezer: 'https://www.deezer.com/album/1063522321' } },
   { titulo: 'Rise Again', tipo: 'Sencillo', fecha: '2026-08-26', genero: 'Rock',
     portada: 'assets/img/portadas/rise-again.webp',
-    enlaces: { apple: 'https://music.apple.com/us/album/rise-again-single/6805574948', deezer: 'https://www.deezer.com/album/1063688811' } },
+    enlaces: { spotify: 'https://open.spotify.com/album/7IN7qGEj0XC89ZuqFhQI6Z', apple: 'https://music.apple.com/us/album/rise-again-single/6805574948', deezer: 'https://www.deezer.com/album/1063688811' } },
   { titulo: 'Cure My Tragedy', tipo: 'Sencillo', fecha: '2026-08-12', genero: 'Rock',
     portada: 'assets/img/portadas/cure-my-tragedy.webp',
     enlaces: { youtube: 'https://www.youtube.com/watch?v=ZoM25X4KyQQ', apple: 'https://music.apple.com/us/album/cure-my-tragedy-single/6800438083', deezer: 'https://www.deezer.com/album/1051819022' } },
