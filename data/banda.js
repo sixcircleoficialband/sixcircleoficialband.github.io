@@ -132,7 +132,7 @@ SC.lanzamientos = [
     enlaces: { spotify: 'https://open.spotify.com/album/7IN7qGEj0XC89ZuqFhQI6Z', apple: 'https://music.apple.com/us/album/rise-again-single/6805574948', deezer: 'https://www.deezer.com/album/1063688811' } },
   { titulo: 'Cure My Tragedy', tipo: 'Sencillo', fecha: '2026-08-12', genero: 'Rock',
     portada: 'assets/img/portadas/cure-my-tragedy.webp',
-    enlaces: { youtube: 'https://www.youtube.com/watch?v=ZoM25X4KyQQ', apple: 'https://music.apple.com/us/album/cure-my-tragedy-single/6800438083', deezer: 'https://www.deezer.com/album/1051819022' } },
+    enlaces: { spotify: 'https://open.spotify.com/album/5794USBJVQ2s7FDMwAuTSK', youtube: 'https://www.youtube.com/watch?v=ZoM25X4KyQQ', apple: 'https://music.apple.com/us/album/cure-my-tragedy-single/6800438083', deezer: 'https://www.deezer.com/album/1051819022' } },
   { titulo: 'Golden Sun', tipo: 'Sencillo', fecha: '2026-07-24', genero: '',
     portada: 'assets/img/portadas/golden-sun.webp',
     enlaces: { youtube: 'https://www.youtube.com/watch?v=N1l0gToUTE0', amazon: 'https://music.amazon.es/albums/B0H9FMPSGJ', apple: '', deezer: 'https://www.deezer.com/album/1032375292' } },
